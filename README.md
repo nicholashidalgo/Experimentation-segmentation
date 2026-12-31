@@ -1,13 +1,13 @@
 # Experimentation & Segmentation
 
-**[Live Interactive Dashboard](https://nicholasjh-work.github.io/feature-adoption-retention/)**
+**[Live Interactive Dashboard](https://nicholashidalgo.github.io/feature-adoption-retention/)**
 
 A/B test analysis framework and behavioral user segmentation for a wearable health platform. Uses statistical testing (Welch's t-test, Cohen's d, confidence intervals) and K-Means clustering on health KPIs.
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/nicholasjh-work/Experimentation-segmentation.git
+git clone https://github.com/nicholashidalgo/Experimentation-segmentation.git
 cd Experimentation-segmentation
 pip install -r requirements.txt
 
@@ -103,8 +103,8 @@ result.treatment_mean  # 53.2
 
 ## Related Repos
 
-- [Infra-data-pipelines](https://github.com/nicholasjh-work/Infra-data-pipelines) - Data generation and ingestion
-- [feature-adoption-retention](https://github.com/nicholasjh-work/feature-adoption-retention) - Weekly adoption metrics and cohort retention
+- [Infra-data-pipelines](https://github.com/nicholashidalgo/Infra-data-pipelines) - Data generation and ingestion
+- [feature-adoption-retention](https://github.com/nicholashidalgo/feature-adoption-retention) - Weekly adoption metrics and cohort retention
 
 ## Tech Stack
 
